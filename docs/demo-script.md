@@ -1,0 +1,15 @@
+# Demo video script
+
+**Target runtime: 4 minutes 10 seconds.** Start on the app with the sidebar expanded. If you have already used the demo in this browser session, click **Reset fictional demo** before recording. Keep the roster month on December 2026.
+
+| Time | Clicks | What to show and say |
+| --- | --- | --- |
+| 0:00–0:25 | Start on **Roster views**. Click **Generate monthly draft**. | “This roster planner uses fictional data for 32 employees, 12 brands and four pods. Ten brands have one regular primary and separate backup authorization. Here is the full December draft.” Point to **Valid draft**, **0 slots with gaps**, **0 blocking issues** and **0 preference warnings**. |
+| 0:25–1:10 | In **View**, click **Brand**. Choose **Fern & Finch**. In **Day filter**, choose **2026-12-06**, then **2026-12-25**. With the holiday still selected, change **Brand** to **Clay Harbor**. | Fern & Finch Customer Support shows required **1** on both dates. Abandoned Cart Conversions shows required **0**, closed on Sunday and then for Christmas Day. Clay Harbor Customer Support is closed on Christmas. “The client duty can be open while an individual employee is off. The calendar decides how many people are needed, and availability decides who can cover it.” |
+| 1:10–1:30 | Click **Pod** and choose **Harbor**. | Point to **Kavya Rao** as pod lead. Show the client-coverage and employee-calendar headings. “I can review a pod's brands and its people from the same draft.” |
+| 1:30–2:25 | Sidebar **Workspace → December change demo**. Keep **Single resource**. Click **Mark Asha Naik unavailable**. | Read **2026-12-10**. Both Fern & Finch duties drop from **1/1** to **0/1**. The impact table shows both affected duties and the sidebar's **Finalize roster** is disabled. Point to the invalid assignment reasons and the **Riya Bose** additions. “Both duties share one compatible inbox block. The checker verifies Riya's other duties before the app proposes assigning her.” |
+| 2:25–2:55 | Click **Apply suggested changes**. | Both duties return to **1/1** and the status returns to **Valid draft**. “The preview removes Asha's unavailable assignments and adds Riya. The other dates stay as they were.” |
+| 2:55–3:35 | Change **Scenario** to **Multi-resource**. Click **Mark Diya Sen unavailable**. | At **2026-12-11**, Copper Kite Customer Support drops from **2/2** to **1/2**. Point to **Ravi Nair** as the remaining valid Support employee and **Ritu More** as the suggested authorized addition. NDR stays at **1/1**. Click **Apply suggested changes** to restore **2/2**. |
+| 3:35–4:10 | Click **Finalize roster** in the sidebar. Choose **Workspace → Downloads**. | Show **Finalized**, then **Download roster coverage CSV**. “The generator fills the duties with fewest available people first. The same checker grades the draft after edits and before finalization. It reports a gap when valid coverage remains below the minimum.” |
+
+If showing the repair menu after either absence, pause before applying it so the viewer can see both the invalid row to remove and the proposed backup row.

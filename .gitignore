@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+.env
+.streamlit/secrets.toml
+AI*Internship*Assessment*.pdf
+datastraw-assessment-brief*.md
