@@ -2,6 +2,14 @@
 
 A Python and Streamlit roster planner for a fictional Datastraw assessment scenario. It generates a monthly client-coverage draft, shows each employee's schedule, and validates schedule or configuration changes before an operator finalizes the roster.
 
+**[Walk through the demo](docs/demo-script.md) · [Scheduling rules](scheduler.py) · [Test cases](tests/test_scheduler.py)**
+
+## What to look for
+
+Start with the December draft and remove one available employee using the demo controls. Check the affected brand and process, then review the proposed replacement. A full-looking calendar can still leave a queue uncovered.
+
+The app uses a session-local SQLite database. Download the CSVs before ending your session. To inspect the logic without installing Streamlit, run `python -m unittest discover -s tests -p "test_scheduler.py"` from the repository root with Python 3.12.
+
 ## Run locally
 
 Install Python **3.12** and run these commands from the project directory. The app opens at http://localhost:8501.
@@ -111,23 +119,8 @@ I would add bounded search for difficult gaps, including reviewable swaps. Today
 
 Greedy scheduling is deterministic and can leave work uncovered even when a different arrangement could cover it. Repairs can add coverage and exclude hard-unavailable assignments on a selected date. They do not automatically move valid workers between duties. The work-block model is an estimate and does not model hourly demand, fairness targets, overtime, overnight shifts or labour compliance. Finalization is an in-session review state. Later edits reopen a draft.
 
-## Publish on GitHub and deploy
+## Optional deployment
 
-1. Sign in to GitHub as `thexplorer01` and create an empty **public** repository named `smart-roster-management-system`. Leave GitHub's README, license and gitignore initialization unchecked.
-2. From the project folder run the same Git commands in PowerShell or Bash. Review the staged filenames before committing.
-
-```text
-git init -b main
-git add .gitignore README.md requirements.txt app.py data.py scheduler.py seed.py settings.py docs/demo-script.md tests/test_scheduler.py tests/test_app.py
-git diff --cached --name-only
-git commit -m "Build Smart Roster Management System"
-git remote add origin https://github.com/thexplorer01/smart-roster-management-system.git
-git remote -v
-git push -u origin main
-```
-
-3. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub access. Choose **Create app → Yup, I have an app**. Enter repository `thexplorer01/smart-roster-management-system`, branch `main` and main file path `app.py`.
-4. In **Advanced settings**, choose Python **3.12**, save, and deploy. `requirements.txt` is at the repository root. No secrets are needed.
-5. Open the URL Streamlit assigns in a signed-out window. Generate the December draft and check the baseline, the absence demo, and the CSV downloads before sharing the actual URL.
-
-Official instructions: [Publish local code to GitHub](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github) · [Deploy on Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+1. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub access. Choose **Create app → Yup, I have an app**. Enter repository `thexplorer01/smart-roster-management-system`, branch `main` and main file path `app.py`.
+2. In **Advanced settings**, choose Python **3.12**, save, and deploy. `requirements.txt` is at the repository root. No secrets are needed.
+3. Open the URL Streamlit assigns in a signed-out window. Generate the December draft and check the baseline, the absence demo, and the CSV downloads before sharing the actual URL.
